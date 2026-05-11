@@ -1,0 +1,1 @@
+docker run -d --name ada_track --gpus all --shm-size=16g -v "D:\1.git file\git school  job\py-docker\ADA-Track-ada_track_pp\ADA-Track-ada_track_pp:/workspace" -v "D:\1.git file\git school  job\py-----camera\PF-Track-main\data\nuscenes:/workspace/data/nuscenes" ada_track:v2.0 bash -c "while true; do sleep 3600; done"
